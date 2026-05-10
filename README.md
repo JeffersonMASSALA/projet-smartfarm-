@@ -1,0 +1,2 @@
+# projet-smartfarm-
+intellij + maven 
